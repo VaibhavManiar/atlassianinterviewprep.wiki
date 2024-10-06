@@ -61,7 +61,7 @@ Resourcefulness:
 
 
 
-System Design Questions:
+# System Design Questions:
 Tagging System
 HLD
 LLD
@@ -77,7 +77,7 @@ Design colour picker
 Tagging Atlassian products
 
 
-Problem Statement
+# Problem Statement
 Ask Clarifying Questions
 Showcase and discuss on Approaches and Tradeoffs
 Test Cases and Edge Cases
@@ -119,7 +119,7 @@ Clean comments
 
 - Could you explain time and space complexity? 
 	
-**Code Link:** https://github.com/VaibhavManiar/evm.git 
+**Code Link:** https://github.com/VaibhavManiar/evm.git
 
 ### Collection of Files
 - System store files which can grouped into collections
@@ -152,6 +152,8 @@ Clean comments
 - Explain the internal implementations of DS used
 - Explain time and space complexity.
 
+**Code Link:** https://github.com/VaibhavManiar/file-system.git
+
 
 ### Popular content: Instagram feed: Given a stream of content IDs. Along with an associated action to be performed on it. ex: content: video
 
@@ -160,8 +162,6 @@ Clean comments
       * Decrease popularity by 1 on likes and comment removal
 - Content IDs are positive integers
 - Implement a class that can return the most popular content ID anytime while consuming the stream of content IDs. and its associated actions. if there are no content IDs with popularity greater than 0, return -1.
-
-
 
 #### Scaleup 1:
 - In case of a tie, return the most recently consumed content id.
@@ -175,6 +175,8 @@ Clean comments
 - The interviewer will share a snippet of the sudo code.
 - Think about tie cases.
 
+**Code Link:** https://github.com/VaibhavManiar/atlassianinterviewprep/blob/master/ContentPopulatityCalculator.java
+
 
 ### Commodity Prices:
 Imagine you are given a stream of data points. It consists of timestamps and commodity prices. Return the maximum commodity price at any point in time. The timestamp of the stream is out of order or there can be duplicate timestamp. We need to update the commodity price at that particular timestamp. If an entry for the timestamp already exists. Create an in-memory solution to prioritise frequent reads and writes.
@@ -185,4 +187,4 @@ Imagine you are given a stream of data points. It consists of timestamps and com
 #### Hint: 
 - The interviewer will provide a small snippet of the sudo code.
 
-
+**Code Link:** https://github.com/VaibhavManiar/atlassianinterviewprep/blob/master/CommodityPriceConsumer.java
