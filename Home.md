@@ -1,0 +1,188 @@
+# Pre Read
+
+## Set of Interviews for Principal Software Engineer
+- Atlassian DS Algo
+- Code Design
+- Backend System Design
+- Leadership Craft 
+- Value
+
+## Coding Questions:
+### Content Management System: 
+- Find the Popularity of each content. Find the top popular content.
+https://leetcode.com/discuss/interview-question/1508471/code-design-file-processing-scenario 
+
+- Knapsack 
+- Snake Game
+
+
+
+
+# Discussion Points in the Interview
+- IDE - No AI Tools
+- Machine Coding
+- Be a driver 
+- Interactive 
+- Unit Tests (Must)
+- Test Driven
+- Less Hand Holding
+- Note Problem Statement
+- Keep Ask Questions
+- Multiple Approaches
+- Pros and Cons
+
+
+## Expectations in Coding Rounds
+- Discuss multiple approaches
+- Approach Limitations
+- Best Practices
+- Production level code
+- Readable 
+- Naming should correct
+- Low Coupling 
+- Performance, Maintainability
+- Multiple Technics to improve code quality
+- Adaptability:  New requirements, justify decisions
+- Try to solve bugs
+- Pros and cons 
+
+### Conceptual Thinking 
+- Challenges 
+- Pros /Cons
+- Break down the problem and discuss on each.
+- Complexity 
+- Logging, Exception 
+
+Communication and Decisions:
+- TradeOffs
+
+Resourcefulness:
+- Any resource can be used to finish 
+
+
+
+System Design Questions:
+Tagging System
+HLD
+LLD
+APIs
+Find all the contents by Tag
+Find all the tags over the content.
+API Rate Limiter 
+Design Snake and Ladder Game
+Voting System (Rank Based or Stream of votes)
+Tagging files and Top N collections/tags
+Web crawler
+Design colour picker
+Tagging Atlassian products
+
+
+Problem Statement
+Ask Clarifying Questions
+Showcase and discuss on Approaches and Tradeoffs
+Test Cases and Edge Cases
+Automated Testing
+Performance of Solution
+Code is easy to understand refactor 
+Naming variables properly
+Renaming variables as the situation changes
+Clean comments
+
+
+
+
+# Code Design - DS/Algo
+## Points to be taken care
+- Ask Clarifying Questions
+- Showcase and discuss on Approaches and Tradeoffs
+- Test Cases and Edge Cases
+- Automated Testing
+- Performance of Solution
+- Code is easy to understand refactor 
+- Naming variables properly
+- Renaming variables as the situation changes
+- Clean comments
+
+## Sample Questions:
+### Voting Application
+- Find the winner of a hackathon round. 
+- List Ballets (Votes)
+- List of Candidates in descending order
+- Assume that we extract names from the votes as we process 
+- Voters can vote for 3 different candidates 👍 
+        * 1st vote -> 3points
+	* 2nd vote -> 2points
+- Deal with tie condition
+- How to take care of tie-breaking
+	* 1st candidate with the largest number of points wins
+	* 1st candidate with most 1st place vote will win 
+
+- Could you explain time and space complexity? 
+	
+**Code Link:** https://github.com/VaibhavManiar/evm.git 
+
+### Collection of Files
+- System store files which can grouped into collections
+- Interested in knowing where 
+
+- Generate a report. The collection is tagging - check with the interviewer also
+	* Total size of all the files stored
+	* Top n collections by file size - n in input
+	* Collections No files 
+	* Files not in any collection 
+	* Files in collection
+	* Collection with the same size.
+	* More cases think
+
+- Files in multiple collections 
+	* Allowing files to be part of multiple collections, we want collection size to be the total size of all files in the collection itself however total size is reported to each file only once.
+	* Update multiple collection sizes as you iterate.
+
+- Hierarchical collection:
+	* Collections inside collection
+	* Size of the collection the total size of the collection + the size of files in that collection
+	* Collection as a tree/graph and calculate 
+
+- Real-time reporting
+	* Instead of receiving the total file as input. Instead, file events and maintain reports in real-time, so that the web frontend reads them. 
+        * File events - 1. File added OR  2. File deleted.
+
+#### Hint:
+- Use priority queues
+- Explain the internal implementations of DS used
+- Explain time and space complexity.
+
+
+### Popular content: Instagram feed: Given a stream of content IDs. Along with an associated action to be performed on it. ex: content: video
+
+- There are 2 actions associated with content ID:
+      * Increase popularity by 1 on likes and comments. 
+      * Decrease popularity by 1 on likes and comment removal
+- Content IDs are positive integers
+- Implement a class that can return the most popular content ID anytime while consuming the stream of content IDs. and its associated actions. if there are no content IDs with popularity greater than 0, return -1.
+
+
+
+#### Scaleup 1:
+- In case of a tie, return the most recently consumed content id.
+
+#### Scaleup 2
+- What if all the data does not fit into one physical hardware? 
+- N server boxes - Consistent Hashing
+- Single point of failure - Replication
+
+#### Hint:
+- The interviewer will share a snippet of the sudo code.
+- Think about tie cases.
+
+
+### Commodity Prices:
+Imagine you are given a stream of data points. It consists of timestamps and commodity prices. Return the maximum commodity price at any point in time. The timestamp of the stream is out of order or there can be duplicate timestamp. We need to update the commodity price at that particular timestamp. If an entry for the timestamp already exists. Create an in-memory solution to prioritise frequent reads and writes.
+
+#### Scaleup 1
+- Add a method int getCommodityPrice(int timestamp, int checkpoint) that provides a mechanism to manage and query commodity prices at a specific timestamp associating each update with a unique checkpoint identifier. Every upsert operation is related to the unique checkpoint.
+
+#### Hint: 
+- The interviewer will provide a small snippet of the sudo code.
+
+
