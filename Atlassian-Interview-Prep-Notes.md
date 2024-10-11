@@ -188,3 +188,113 @@ Imagine you are given a stream of data points. It consists of timestamps and com
 - The interviewer will provide a small snippet of the sudo code.
 
 **Code Link:** https://github.com/VaibhavManiar/atlassianinterviewprep/blob/master/CommodityPriceConsumer.java
+
+
+-----------
+
+# Code Design Round: 
+* IDE Setup 
+* Laguange agnostic
+* Video on
+* Note Problem Statement 
+* Collection Functional 
+* Security, Maintainability, Reliability, Performance
+* Ask questions and write assumptions
+* Production-ready code.
+* Edge Case
+* Basic Level Question + Scale up Question
+* Time Management => 25 + 10 + 10
+* Interactive Discussion
+* Proactively talk about Tradeoffs in approaches.
+* Breakdown problem statement 
+* Unit tested
+* Discuss the test cases.
+* No AI Tools
+* Code Quality 
+* Low Coupling 
+* Code Readability
+* Adaptable Code
+* Choises, Rapid Learning 
+* Demonstrate Experience by past experience
+
+
+## Conceptualization: 
+* Abstraction
+* Logging, Exception
+* Describe high-level 
+* Vider Range of concept selectection
+* Select Map for fast lookup
+* Talk through improvisation changes in context of 
+* Discuss the conrrency issues.
+
+
+## Decision Making 
+* Solve all the problems asked
+* Articulate the pro
+* Understand the shortcuts 
+* Tradeoffs 
+* Minimal Prompts or help should be needed
+
+## Resourcefulness 
+* IDE
+* Print Statement 
+* Google the 
+* Be more independent
+* Ask questions from the interviewer
+
+Sample:
+* Game of chess
+* Time Explorer
+* Middleware router
+* Rate Limiter 
+
+Check: Blind, Glassdoor, Leetcode
+
+# System Design 
+* Ask clarifying questions
+* Discuss multiple approaches (2 approaches): Tradeoffs
+* Functional and Non-Functional Requirements: Security, Scalabity, Performance and Reliability
+
+## Assessment Area:
+*. Problem Solving & Analytical Thinking:
+* Breakdown problem 
+* Data access patterns 
+* Take charge of 
+* Describe the problem 
+* Limitations and correctly identify Scalability challenge 
+
+
+## Technical procession
+* Scale
+* High Throughput
+* Rate limits & content limits and other orthogonal concerns
+* Tradeoffs and provide solutions for it.
+* Different Scaling techniques
+* Deep knowledge of technology
+* Clarifying question
+
+## Operational Mindset:
+* Describe bottleneck: single point failure, performance, latency
+* Observability
+* Discuss Test Build and Deployment 
+* Clearly enumerate failures
+* Describe Opententila trade-offs 
+* Eventual Consistency: CQRS
+* Scale motoring 
+
+## Technical Adaptability
+* Proactively justify decisions with data
+
+## Decision making:
+* Keep track of progress
+* Pros and Cons
+* Data-driven mindset 
+* Ability to divide problems into smaller ones and 
+* Take decisions wider context.
+* Functional And Non-Functional
+* Clarifying questions should be open-ended.
+* Approaches
+
+
+Sample Questions:
+* 
