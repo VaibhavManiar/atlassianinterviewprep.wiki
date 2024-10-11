@@ -298,3 +298,73 @@ Check: Blind, Glassdoor, Leetcode
 
 Sample Questions:
 * 
+
+
+
+***
+
+Code Design:
+* Test Cases
+* Edge Cases
+* Base + Scaleup
+
+* Rate Limiter => x req per y sec, sliding, fixed window
+Credit System: accumalation, decrement, rate limit on zero
+
+
+* Middleware router for a web services: as per the path return different strings. These will represent functions to invoke in real application.
+Interface of router in code format will shared
+- Unknown path matching and varialbles in path
+
+Extend route declaration, suich that we can have wild cards in the path
+
+- They will give implementation and ask to allow the ability to add arguments to the handlers via path parameters.
+- 
+
+
+* Game of snake:
+- Basic Logic
+- Move functions up/down/ left/right
+- One step at time
+- initial size 3 grow by every 5 moves
+- game ends when the snake hits itself
+- wall hit
+
+
+Scaleup:
+1. snake will move every sec until direction is changed as per the direction
+
+2. Render: print the snake positions and points x time per minute (clarify). Renderer need data internal to game. How does render fination and set direction funtion are called by different threads.
+
+3. Snake move when it food ==> Use maps and lists
+
+
+* Cost Explorer :
+Working on payments team, customer susbcribes to jira and interested in exploring how much it will cost them to keep using the product for the rest of the year. Your task to create cost explorer that calculates the total cost a customer has to pay in a unit year. Cost explorer should be able to provide report of :
+1. Monthly Cost :  Generate a bill for each month including the amount for future months for the unit year.
+2. Yearly Cost estimate for the unit year.
+How to define a unit year.
+Keeping one pricing for all the products.
+
+
+Scale up:
+1. Introduce trail plan with trial period
+2. Add multiple products instead of one with yearly cost per product.
+
+
+## System Design:
+
+1. API discriptions
+2. Data Modelling 
+3. Rate Limiting 
+4. Content Limiting 
+5. Operational Cost
+6. Observability 
+7. Security: Auth 
+8. Permisions
+9. Latency, num of suers , permisions, multi region, 
+10. Market place products 
+
+check blind, leetcode, glassdoor.
+
+
