@@ -365,6 +365,15 @@ Scale up:
 9. Latency, num of suers , permisions, multi region, 
 10. Market place products 
 
-check blind, leetcode, glassdoor.
+It will be a HLD, like design a 
+- parking system 
+- elevator
+- jira ticket distribution system based on story points
+- Tag Management System
+- job scheduler
+- rate limiter
+https://www.teamblind.com/post/Atlassian-System-design-interview-QbOBTD5i
+https://github.com/systemdesignfightclub/SDFC/tree/main/system-design/rate-limiter/images
+Must Watch: https://www.youtube.com/playlist?list=PLlvnxKilk3aIKa3Vv688ELv-DeAEg3YQ1
 
-
+For more HLD Questions, please check blind, leetcode, or other sites.
