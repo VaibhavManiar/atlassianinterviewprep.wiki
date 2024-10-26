@@ -476,7 +476,13 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 - Integrations with Mindgate
 - HSM Procurement (Hardware Security Module) - Thales HSM
 
-
-
-
-
+### Setting up Engineering Expectations:
+- SOLID Principles, 
+- Design Patterns, 
+- Unit Testing and proof creation, 
+- Static vulnerability test, 
+- Exception handling, 
+- Fault tolerance, 
+- Cost of coupling vs benefits of reusability 
+- Metrics and Observability Expectations,
+- Progress Communication in a metrics format.
