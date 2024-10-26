@@ -383,7 +383,7 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 
 # Leadership Craft Round
 
-## Responsibilities
+## Expectations
 - Responsible for Analysing the Feasibility, Scoping till Delivery and Maintenance Post Delivery
 
 ## Structure the discussion:
@@ -392,7 +392,7 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 - Outcome and Incremental delivery.
 
 ## Process and progress path
-### Analysing:
+### Analysing: (Strategic Road Map)
 - Understanding requirement
 - Connecting with other stakeholders for current system availability
 - Doing feasibility studies
@@ -401,7 +401,7 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 - Doing POCs
 
 
-### Stakeholder Management and Alignment:
+### Stakeholder Management and Alignment: (Strategic Roadmap)
 - Started communications through email to give high-level project details and share cause.
 - Then I started with Live Online Communications to align the reasons.
 	- A big bang communication with all the stakeholders.
@@ -437,5 +437,36 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 6. Support the growth of other individuals in the project or in your team. Situational Leadership Model.
 
 ### Success Metrics
+
+
+## Project to Discuss: Credit on UPI
+
+### Analysing: (Strategic Road Map)
+**Understanding requirement:**
+- Set with the product and business team to under how they are looking at enabling credit (credit card and credit line) on UPI.
+- Helped them to clean up the product document and come up with the finalised product requirement and product approach.
+- Understood the product strategy and business impact of it as per the company perspective, what all are the potential customers and how are they gonna use it.
+-  How it's affecting customers business.
+
+
+**Doing feasibility studies:**
+- Understanding what is available in bits and pieces that will be used in the project to create an end-to-end Credit On UPI Platform.
+- Ex: Loan System is available, the accounting system is available, tokenization is available but UPI Issue is not available, payment account providers are not present, authentication is not available, network setup with NPCI not available, ORG registration with NPCI not available, certification strategy from NPCI not available and so on...
+
+**Finding gaps in the current system to implement and Risk Analysis and Highlighting it:**
+
+**Finding Technology Gaps in the Current System:**
+- As we are using PostgreSQL and as per the requirement of the number of transactions per second (5000 TPS) it was impossible to have a single node database. So we need to think about whether to introduce a new data store that is transactional in nature, maintenance, creating knowledge around it and the cost of that as well.
+- Till now the
+
+**Connecting with other stakeholders for current system availability:**
+- Connected with stakeholders like network infra team, data infra team, security infra team, DevOps team, and other engineering teams.
+- Aligned all the stakeholders with the requirements.
+- Asking for a few of their team members who can support the project.
+
+
+
+- Doing POCs
+
 
 
