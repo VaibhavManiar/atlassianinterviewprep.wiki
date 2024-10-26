@@ -427,7 +427,6 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 ### Behavioural:
 - Conflict of interest within your group.
 
-
 ### Knowledge Sharing:
 1. Tech Sessions
 2. Code Reviews
@@ -437,14 +436,14 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 6. Support the growth of other individuals in the project or in your team. Situational Leadership Model.
 
 ### Success Metrics
-
+- 
 
 ## Project to Discuss: Credit on UPI
 
 ### Analysing: (Strategic Road Map)
 **Understanding requirement:**
-- Set with the product and business team to under how they are looking at enabling credit (credit card and credit line) on UPI.
-- Helped them to clean up the product document and come up with the finalised product requirement and product approach.
+- Set with the product and business team to understand how they are looking at enabling credit (credit card and credit line) on UPI.
+- Work with the Product Team to clean up the product document and come up with the finalised product requirement and product approach.
 - Understood the product strategy and business impact of it as per the company perspective, what all are the potential customers and how are they gonna use it.
 -  How it's affecting customers business.
 
@@ -470,14 +469,32 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 	- Further divided milestones into tasks and came up with the risks and story points to achieve.
 	- Came up with the risk mitigation strategies.
 
-### Risk Analysis and Mitigation Strategies:
-- Alignment with NPCI through Bank --> ORG setup, certificates exchange & handshake, network setup with NPCI through bank network.
-- NPCI Certifications
-- Integrations with Mindgate
-- HSM Procurement (Hardware Security Module) - Thales HSM
+### Risk Analysis, Evaluation and Mitigation Strategies:
+**Risk Register:**
+Known - Known
+Known - Unknown
+Unknown - Unknown 
 
-### Solution Documentation:
-- 
+**Contingency** - Only planning no cost added
+**Mitigation** - Actions already taken and cost added accordingly
+
+**Risk Appetite** --> How much risk can be bearable?  
+
+- Design:
+- Cost:
+- Time:
+- Alignment with NPCI through Bank --> ORG setup, SSL certificates exchange & handshake, network setup with NPCI through bank network. (Known-Known)
+- NPCI Certifications (Both Known - Known and Known - Unknown)
+- Integrations with Mindgate (Known - Known)
+- HSM Procurement (Hardware Security Module) & Integration - Thales HSM 
+- Dependent Systems Scalability: 
+
+
+### Documentation:
+- Conceptual Document
+- Technical Solution Document
+- Approaches and Tradeoffs Documentation.
+
 
 ### Setting up Engineering Expectations:
 - SOLID Principles, 
