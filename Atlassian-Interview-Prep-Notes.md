@@ -476,6 +476,9 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 - Integrations with Mindgate
 - HSM Procurement (Hardware Security Module) - Thales HSM
 
+### Solution Documentation:
+- 
+
 ### Setting up Engineering Expectations:
 - SOLID Principles, 
 - Design Patterns, 
