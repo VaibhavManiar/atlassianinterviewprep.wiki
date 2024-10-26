@@ -376,4 +376,66 @@ https://www.teamblind.com/post/Atlassian-System-design-interview-QbOBTD5i
 https://github.com/systemdesignfightclub/SDFC/tree/main/system-design/rate-limiter/images
 Must Watch: https://www.youtube.com/playlist?list=PLlvnxKilk3aIKa3Vv688ELv-DeAEg3YQ1
 
-For more HLD Questions, please check blind, leetcode, or other sites.
+For more HLD Questions, please check blind, leet-code, or other sites.
+
+
+***
+
+# Leadership Craft Round
+
+## Responsibilities
+- Responsible for Analysing the Feasibility, Scoping till Delivery and Maintenance Post Delivery
+
+## Structure the discussion:
+- Large Scale Project with agile strategy and milestones
+- Impact of the project and well tied to the business goals.
+- Outcome and Incremental delivery.
+
+## Process and progress path
+### Analysing:
+- Understanding requirement
+- Connecting with other stakeholders for current system availability
+- Doing feasibility studies
+- Finding gaps in the current system to implement this
+- Finding Technology Gaps in the system
+- Doing POCs
+
+
+### Stakeholder Management and Alignment:
+- Started communications through email to give high-level project details and share cause.
+- Then I started with Live Online Communications to align the reasons.
+	- A big bang communication with all the stakeholders.
+	- Then starting the communication with each stakeholder team and setting the expectations and helping them to find gaps in the system.
+	- Divided the end goal into various milestones.
+	- Further divided milestones into tasks and came up with the risks and story points to achieve.
+	- Came up with the risk mitigation strategies.
+
+### Planning:
+- Risk Analysis and Mitigation Strategy
+- Setting Expectations for a larger team: Engineering Best practices (SOLID Principles, Design Patterns, Unit Testing and proof creation, static vulnerability test, exception handling, fault tolerance, cost of coupling vs benefits of reusability and so on...), Metrics and Observability Expectations, 
+- Progress Communication in a metrics format.
+
+
+### Technology Decisions:
+- Trade-off decisions.
+- Metrics and Data Points for making that decision.
+- How to maintain high code quality.
+
+### Regular Communication on progress metrics.
+
+
+### Behavioural:
+- Conflict of interest within your group.
+
+
+### Knowledge Sharing:
+1. Tech Sessions
+2. Code Reviews
+3. Design and Tech selection discussions.
+4. Involving team in POCs and decision makings.
+5. Providing and taking Reviews.
+6. Support the growth of other individuals in the project or in your team. Situational Leadership Model.
+
+### Success Metrics
+
+
