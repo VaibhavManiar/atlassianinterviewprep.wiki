@@ -457,16 +457,26 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 
 **Finding Technology Gaps in the Current System:**
 - As we are using PostgreSQL and as per the requirement of the number of transactions per second (5000 TPS) it was impossible to have a single node database. So we need to think about whether to introduce a new data store that is transactional in nature, maintenance, creating knowledge around it and the cost of that as well.
-- Till now the
 
-**Connecting with other stakeholders for current system availability:**
+### Connecting with other stakeholders for current system availability:
 - Connected with stakeholders like network infra team, data infra team, security infra team, DevOps team, and other engineering teams.
 - Aligned all the stakeholders with the requirements.
 - Asking for a few of their team members who can support the project.
+- Started communications through email to give high-level project details and share the cause.
+- Then I started with Live Online Communications to align the reasons.
+	- A big bang communication with all the stakeholders.
+	- Then starting the communication with each stakeholder team and setting the expectations and helping them to find gaps in the system.
+	- Divided the end goal into various milestones.
+	- Further divided milestones into tasks and came up with the risks and story points to achieve.
+	- Came up with the risk mitigation strategies.
+
+### Risk Analysis and Mitigation Strategies:
+- Alignment with NPCI through Bank --> ORG setup, certificates exchange & handshake, network setup with NPCI through bank network.
+- NPCI Certifications
+- Integrations with Mindgate
+- HSM Procurement (Hardware Security Module) - Thales HSM
 
 
-
-- Doing POCs
 
 
 
