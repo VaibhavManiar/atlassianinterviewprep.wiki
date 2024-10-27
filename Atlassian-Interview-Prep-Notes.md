@@ -16,8 +16,6 @@ https://leetcode.com/discuss/interview-question/1508471/code-design-file-process
 - Snake Game
 
 
-
-
 # Discussion Points in the Interview
 - IDE - No AI Tools
 - Machine Coding
@@ -442,9 +440,9 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 
 ### Analysing: (Strategic Road Map)
 **Understanding requirement:**
-- Set with the product and business team to understand how they are looking at enabling credit (credit card and credit line) on UPI.
-- Work with the Product Team to clean up the product document and come up with the finalised product requirement and product approach.
-- Understood the product strategy and business impact of it as per the company perspective, what all are the potential customers and how are they gonna use it.
+- Set up a meeting with the product and business team to understand how they are evaluating enabling credit (credit card and credit line) on UPI.
+- Work with the Product Team to clean up the product document and develop the final product requirement and approach.
+- Understood the product strategy and business impact of it as per the company perspective, what all are the potential customers and how they are gonna use it.
 -  How it's affecting customers business.
 
 
@@ -487,13 +485,37 @@ Unknown - Unknown
 - NPCI Certifications (Both Known - Known and Known - Unknown)
 - Integrations with Mindgate (Known - Known)
 - HSM Procurement (Hardware Security Module) & Integration - Thales HSM 
-- Dependent Systems Scalability: 
+- Dependent Systems Scalability:
+
+
+-----
+**Known-Known Risks:**
+- **Transaction failures due to network issues:** Automated heartbeat checks (as mentioned in your Credit on UPI project) can help mitigate this by proactively identifying issues between your servers and NPCI.
+- **Scalability challenges:** You would need to ensure that the system can handle spikes by performing load testing and having a partitioned database structure.
+- **Security threats:** Securing cryptographic keys via HSM and ensuring proper IAM policies to restrict access to sensitive data.
+- **Connection with NPCI through Bank** --> ORG setup, SSL certificates exchange & handshake, network setup with NPCI through bank network. (Known-Known)
+- **NPCI Certifications:**
+
+
+
+**Known-Unknown Risks:**
+- **Unforeseen traffic spikes:** UPI is growing rapidly, and during key events or promotions, traffic may grow unpredictably. Preemptive load testing and having auto-scaling architecture can help manage this.
+- **Regulatory changes from NPCI:** Being up to date with regulatory requirements is important as new mandates could affect your architecture and compliance mechanisms.
+
+
+**Unknown-Unknown Risks:**
+- **New types of fraud or security vulnerabilities:** Continuous monitoring, a robust incident management framework, and collaboration with security teams would help in mitigating unforeseen security risks.
+- **Interoperability challenges with third-party systems:** 1. As new third-party players integrate into the UPI ecosystem, unforeseen compatibility issues may arise.  2. Integrations with Mindgate.
+-----
+
 
 
 ### Documentation:
 - Conceptual Document
 - Technical Solution Document
-- Approaches and Tradeoffs Documentation.
+    - Approaches and Tradeoffs Documentation.
+    - Non-Functional Requirement Documentation
+- Implementation Tasks.
 
 
 ### Setting up Engineering Expectations:
@@ -506,3 +528,6 @@ Unknown - Unknown
 - Cost of coupling vs benefits of reusability 
 - Metrics and Observability Expectations,
 - Progress Communication in a metrics format.
+
+### Design Decisions:
+- 
