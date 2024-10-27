@@ -468,6 +468,7 @@ For more HLD Questions, please check blind, leet-code, or other sites.
 	- Came up with the risk mitigation strategies.
 
 ### Risk Analysis, Evaluation and Mitigation Strategies:
+
 **Risk Register:**
 Known - Known
 Known - Unknown
@@ -478,17 +479,6 @@ Unknown - Unknown
 
 **Risk Appetite** --> How much risk can be bearable?  
 
-- Design:
-- Cost:
-- Time:
-- Alignment with NPCI through Bank --> ORG setup, SSL certificates exchange & handshake, network setup with NPCI through bank network. (Known-Known)
-- NPCI Certifications (Both Known - Known and Known - Unknown)
-- Integrations with Mindgate (Known - Known)
-- HSM Procurement (Hardware Security Module) & Integration - Thales HSM 
-- Dependent Systems Scalability:
-
-
------
 **Known-Known Risks:**
 - **Transaction failures due to network issues:** Automated heartbeat checks (as mentioned in your Credit on UPI project) can help mitigate this by proactively identifying issues between your servers and NPCI.
 - **Scalability challenges:** You would need to ensure that the system can handle spikes by performing load testing and having a partitioned database structure.
@@ -501,13 +491,12 @@ Unknown - Unknown
 **Known-Unknown Risks:**
 - **Unforeseen traffic spikes:** UPI is growing rapidly, and during key events or promotions, traffic may grow unpredictably. Preemptive load testing and having auto-scaling architecture can help manage this.
 - **Regulatory changes from NPCI:** Being up to date with regulatory requirements is important as new mandates could affect your architecture and compliance mechanisms.
+- **HSM Procurement (Hardware Security Module) & Integration** - Thales HSM
 
 
 **Unknown-Unknown Risks:**
 - **New types of fraud or security vulnerabilities:** Continuous monitoring, a robust incident management framework, and collaboration with security teams would help in mitigating unforeseen security risks.
 - **Interoperability challenges with third-party systems:** 1. As new third-party players integrate into the UPI ecosystem, unforeseen compatibility issues may arise.  2. Integrations with Mindgate.
------
-
 
 
 ### Documentation:
