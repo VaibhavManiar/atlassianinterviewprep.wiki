@@ -492,6 +492,7 @@ Unknown - Unknown
 - **Unforeseen traffic spikes:** UPI is growing rapidly, and during key events or promotions, traffic may grow unpredictably. Preemptive load testing and having auto-scaling architecture can help manage this.
 - **Regulatory changes from NPCI:** Being up to date with regulatory requirements is important as new mandates could affect your architecture and compliance mechanisms.
 - **HSM Procurement (Hardware Security Module) & Integration** - Thales HSM
+- Database not 
 
 
 **Unknown-Unknown Risks:**
@@ -519,4 +520,18 @@ Unknown - Unknown
 - Progress Communication in a metrics format.
 
 ### Design Decisions:
-- 
+- **Database Selection & Scaling:** Data sharding among multiple shards: Did a POC between a self-developed library vs using cockroach db. Did sharding as per the account-holder-id. The idea is to distribute data among numerous Postgres instances. 
+Evaluation Criteria: 
+1. Traffic Distribution 
+2. Shard Management 
+3. Instance Management 
+4. Scalability
+5. ReSharding 
+6. Downtime 
+7. Cost 
+8. Observability
+9. Support
+
+
+
+
