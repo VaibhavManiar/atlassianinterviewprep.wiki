@@ -72,6 +72,8 @@ Static Code Analysis + Code Vulnerabilities Scan + Unit Tests Coverage + Success
 - Involving the team in POCs and decision makings.
 - Providing and taking Reviews.
 - Support the growth of other individuals in the project or in your team. Situational Leadership Model.
+![image](https://github.com/user-attachments/assets/fd1dff2e-3969-480b-8669-b4fd395f5cd7)
+
 
 ### Success Metrics
 - 
