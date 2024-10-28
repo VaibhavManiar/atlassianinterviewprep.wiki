@@ -1,13 +1,5 @@
 # Leadership Craft Round
 
-## Modules:
-- Multiple VPA Support
-- Push Provisioning 
-- Message Router in Async Flows and Reversal Handling
-- Payment Account Providers
-- Authentication
-- 
-
 ## Expectations
 - Responsible for Analysing the Feasibility, Scoping till Delivery and Maintenance Post Delivery
 
