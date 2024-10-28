@@ -41,6 +41,7 @@
 - Fault tolerance, 
 - Cost of coupling vs benefits of reusability, 
 - Metrics and Observability
+- Cluster Certification Proofs
 
 ### Technology Decisions:
 - Trade-off decisions.
