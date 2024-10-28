@@ -1,5 +1,13 @@
 # Leadership Craft Round
 
+## Modules:
+- Multiple VPA Support
+- Push Provisioning 
+- Message Router in Async Flows and Reversal Handling
+- Payment Account Providers
+- Authentication
+- 
+
 ## Expectations
 - Responsible for Analysing the Feasibility, Scoping till Delivery and Maintenance Post Delivery
 
@@ -141,7 +149,7 @@ Unknown - Unknown
 ### Design Decisions:
 - **Database Selection & Scaling:** Data sharding among multiple shards: Did a POC between a self-developed library vs using cockroach db. Did sharding as per the account-holder-id. The idea is to distribute data among numerous Postgres instances. 
 
-Evaluation Criteria:
+**Evaluation Criteria:**
 1. Traffic Distribution 
 2. Shard Management 
 3. Instance Management 
@@ -153,8 +161,13 @@ Evaluation Criteria:
 9. Support
 10. Impact Radius 
 
-- **Message Router:** 
+- **Push Provisioning:**
+- **Message Router:**
+- **Token Generator:**
 - **NPCI Connectivity:** Regular Heart Beat to NPCI Network switch.
 - **NPCI Async to Sync Communication:**
-- **CQRS**
+- **CQRS:** Near Cache vs Far Service
 - **Using DB as Near Cache**
+- **Fault Tolerant:** Circuit Breaker, Rate-Limiter.
+- **UPI Authentication:** HSM (Hardware Security Module), Swipe2Pay Authentication (ACS), UPI Passkeys Authentication.
+- **Refactoring PSP - Multi VPA Support:**
