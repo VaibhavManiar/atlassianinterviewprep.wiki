@@ -139,6 +139,9 @@ Unknown - Unknown
 - Technical Solution Document
     - Approaches and Tradeoffs Documentation.
     - Non-Functional Requirement Documentation
+    - Post Delivery: 
+          - Operational Tasks
+          - Operational Cost
 - Implementation Tasks.
 
 
@@ -146,12 +149,14 @@ Unknown - Unknown
 - SOLID Principles, 
 - Design Patterns, 
 - Unit Testing and proof creation, 
-- Static vulnerability test, 
-- Exception handling, 
-- Fault tolerance, 
-- Cost of coupling vs benefits of reusability 
-- Metrics and Observability Expectations,
-- Progress Communication in a metrics format.
+- Static vulnerability test (Snyk)
+- Static Code Analysis (Sonar)
+- Exception handling
+- Fault tolerance
+- Cost of coupling vs benefits of reusability, 
+- Metrics and Observability
+- Cluster Certification Proofs
+- Async Processing & Thread Safety
 
 ### Design Decisions:
 - **Database Selection & Scaling:** Data sharding among multiple shards: Did a POC between a self-developed library vs using cockroach db. Did sharding as per the account-holder-id. The idea is to distribute data among numerous Postgres instances. 
