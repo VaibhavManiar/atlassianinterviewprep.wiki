@@ -141,7 +141,7 @@ Unknown - Unknown
 ### Design Decisions:
 - **Database Selection & Scaling:** Data sharding among multiple shards: Did a POC between a self-developed library vs using cockroach db. Did sharding as per the account-holder-id. The idea is to distribute data among numerous Postgres instances. 
 
-**Evaluation Criteria:**
+> **Evaluation Criteria:**
 1. Traffic Distribution 
 2. Shard Management 
 3. Instance Management 
