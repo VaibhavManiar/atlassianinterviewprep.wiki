@@ -36,16 +36,21 @@
 - SOLID Principles, 
 - Design Patterns, 
 - Unit Testing and proof creation, 
-- Static vulnerability test, 
-- Exception handling,
-- Fault tolerance, 
+- Static vulnerability test (Snyk)
+- Static Code Analysis (Sonar)
+- Exception handling
+- Fault tolerance
 - Cost of coupling vs benefits of reusability, 
 - Metrics and Observability
 - Cluster Certification Proofs
+- Async Processing & Thread Safety
+
+### Code Quality Rating:
+Static Code Analysis + Code Vulnerabilities Scan + Unit Tests Coverage + Success + CCE Test Results ==> Code Quality Rating
 
 ### Technology Decisions:
 - Trade-off decisions.
-- Metrics and Data Points for making that decision.
+- Metrics and data points are needed to make that decision.
 - How to maintain high code quality.
 
 ### Regular Communication on progress metrics.
