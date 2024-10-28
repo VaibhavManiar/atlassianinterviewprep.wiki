@@ -61,12 +61,12 @@ Static Code Analysis + Code Vulnerabilities Scan + Unit Tests Coverage + Success
 
 ### Knowledge Sharing:
 1. Tech Sessions: 
-    a. Async vs Sync Communication
-    b. Event-Driven Communication
-    c. Datastore Selection Strategies
-    d. Postgres DB Performance Improvement using Indexing
-    e. Journey to API Test Automation
-    f. Columnar Datastore - Casandra
+>   a. Async vs Sync Communication
+>   b. Event-Driven Communication
+>   c. Datastore Selection Strategies
+>   d. Postgres DB Performance Improvement using Indexing
+>   e. Journey to API Test Automation
+>   f. Columnar Datastore - Casandra
 2. Code Reviews
 3. Design and Tech selection discussions.
 4. Involving team in POCs and decision makings.
