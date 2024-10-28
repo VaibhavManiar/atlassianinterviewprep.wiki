@@ -158,6 +158,7 @@ Unknown - Unknown
 - **Token Generator:**
 - **NPCI Connectivity:** Regular Heart Beat to NPCI Network switch.
 - **NPCI Async to Sync Communication:**
+- **NPCI Network Simulator**
 - **CQRS:** Near Cache vs Far Service
 - **Using DB as Near Cache**
 - **Fault Tolerant:** Circuit Breaker, Rate-Limiter.
