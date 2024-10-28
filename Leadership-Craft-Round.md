@@ -29,9 +29,18 @@
 
 ### Planning:
 - Risk Analysis and Mitigation Strategy
-- Setting Expectations for a larger team: Engineering Best practices (SOLID Principles, Design Patterns, Unit Testing and proof creation, static vulnerability test, exception handling, fault tolerance, cost of coupling vs benefits of reusability and so on...), Metrics and Observability Expectations, 
+- Setting Expectations for a larger team: Engineering Best practices (SOLID Principles, Design Patterns, Unit Testing and proof creation, static vulnerability test, exception handling, fault tolerance, cost of coupling vs benefits of reusability and so on...), Metrics and Observability Expectations. 
 - Progress Communication in a metrics format.
 
+### Engineering Best Practices:
+- SOLID Principles, 
+- Design Patterns, 
+- Unit Testing and proof creation, 
+- Static vulnerability test, 
+- Exception handling,
+- Fault tolerance, 
+- Cost of coupling vs benefits of reusability, 
+- Metrics and Observability
 
 ### Technology Decisions:
 - Trade-off decisions.
