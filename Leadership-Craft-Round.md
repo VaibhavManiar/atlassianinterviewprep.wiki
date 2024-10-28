@@ -60,18 +60,18 @@ Static Code Analysis + Code Vulnerabilities Scan + Unit Tests Coverage + Success
 - Conflict of interest within your group.
 
 ### Knowledge Sharing:
-1. Tech Sessions: 
->   a. Async vs Sync Communication
->   b. Event-Driven Communication
->   c. Datastore Selection Strategies
->   d. Postgres DB Performance Improvement using Indexing
->   e. Journey to API Test Automation
->   f. Columnar Datastore - Casandra
-2. Code Reviews
-3. Design and Tech selection discussions.
-4. Involving team in POCs and decision makings.
-5. Providing and taking Reviews.
-6. Support the growth of other individuals in the project or in your team. Situational Leadership Model.
+- Tech Sessions: 
+   - Async vs Sync Communication
+   - Event-Driven Communication
+   - Datastore Selection Strategies
+   - Postgres DB Performance Improvement using Indexing
+   - Journey to API Test Automation
+   - Columnar Datastore - Casandra
+- Code Reviews
+- Design and Tech selection discussions.
+- Involving the team in POCs and decision makings.
+- Providing and taking Reviews.
+- Support the growth of other individuals in the project or in your team. Situational Leadership Model.
 
 ### Success Metrics
 - 
